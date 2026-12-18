@@ -1,14 +1,29 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" data-title-en="Legal notice & privacy · SEEP">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Aviso legal y privacidad · SEEP</title>
-  <meta name="description" content="Aviso legal (mentions légales) y política de privacidad de la Sociedad de Economistas Españoles en París." />
+  <meta
+    name="description"
+    content="Aviso legal (mentions légales) y política de privacidad de la Sociedad de Economistas Españoles en París."
+  />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://economistesespagnolesaparis.eu/aviso-legal.html" />
   <meta name="theme-color" content="#102736" />
   <link rel="icon" href="favicon.svg" type="image/svg+xml" />
+
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://economistesespagnolesaparis.eu/aviso-legal.html" />
+  <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="en_GB" />
+  <meta property="og:site_name" content="SEEP" />
+  <meta property="og:title" content="Aviso legal y privacidad · SEEP" />
+  <meta
+    property="og:description"
+    content="Aviso legal (mentions légales) y política de privacidad de la Sociedad de Economistas Españoles en París."
+  />
+
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
   <link
@@ -16,58 +31,71 @@
     rel="stylesheet"
   />
   <link rel="stylesheet" href="styles.css" />
+  <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
   <header class="page-header">
     <nav class="topbar" aria-label="Navegación principal">
-      <a class="brand" href="index.html" aria-label="Volver al inicio SEEP">
+      <a class="brand" href="index.html" aria-label="SEEP · Inicio">
         <span class="brand-mark">SEEP</span>
-        <span class="brand-text">Sociedad de Economistas Españoles en París</span>
+        <span class="brand-text" data-i18n="brand">Sociedad de Economistas Españoles en París</span>
       </a>
+      <div class="topbar-actions">
+        <ul class="menu" id="menu-principal">
+          <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+          <li><a href="quienes-somos.html" data-i18n="nav.about">Quiénes somos</a></li>
+          <li><a href="actividades.html" data-i18n="nav.activities">Actividades</a></li>
+          <li><a href="miembros.html" data-i18n="nav.members">Miembros</a></li>
+          <li><a href="asociacion.html" data-i18n="nav.association">Asociación</a></li>
+          <li><a href="contacto.html" data-i18n="nav.contact">Contacto</a></li>
+        </ul>
+        <button class="lang-toggle" type="button" hidden>EN</button>
+        <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" data-i18n="nav.menu">Menú</button>
+      </div>
     </nav>
-    <h1>Aviso legal y privacidad</h1>
-    <p lang="fr">Mentions légales et politique de confidentialité</p>
+
+    <div class="page-header-content">
+      <h1 data-i18n="legal.title">Aviso legal y privacidad</h1>
+      <p class="lead" lang="fr">Mentions légales et politique de confidentialité</p>
+    </div>
   </header>
 
   <main class="section">
     <div class="legal">
-      <h2>Editor del sitio <span lang="fr">(éditeur)</span></h2>
-      <p>
+      <h2 data-i18n="legal.h.editor">Editor del sitio <span lang="fr">(éditeur)</span></h2>
+      <p data-i18n="legal.editor.p">
         <strong>Société des Économistes Espagnols à Paris</strong> (SEEP), asociación sin ánimo
         de lucro regida por la ley francesa del 1 de julio de 1901.
       </p>
       <ul>
-        <li>Número RNA: W751286286</li>
-        <li>Número SIRET: 13113676400019</li>
-        <li>Sede social: 11 Place Adolphe Chérioux, 75015 Paris, France</li>
-        <li>
-          Correo electrónico:
-          <a href="mailto:societedeseconomistesespagnols@gmail.com">societedeseconomistesespagnols@gmail.com</a>
-        </li>
+        <li><span data-i18n="legal.rna">Número RNA</span>: W751286286</li>
+        <li><span data-i18n="legal.siret">Número SIRET</span>: 13113676400019</li>
+        <li><span data-i18n="legal.seat">Sede social</span>: 11 Place Adolphe Chérioux, 75015 Paris, France</li>
+        <li><span data-i18n="legal.mail">Correo electrónico</span>: <a href="mailto:seep@economistesespagnolesaparis.eu">seep@<wbr />economistesespagnolesaparis.eu</a></li>
       </ul>
 
-      <h2>Director de la publicación <span lang="fr">(directeur de la publication)</span></h2>
-      <p>Elisa Alonso Herrero, presidenta de la asociación.</p>
+      <h2 data-i18n="legal.h.director">Director de la publicación <span lang="fr">(directeur de la publication)</span></h2>
+      <p data-i18n="legal.director.p">Elisa Alonso Herrero, presidenta de la asociación.</p>
 
-      <h2>Alojamiento <span lang="fr">(hébergeur)</span></h2>
-      <p>
+      <h2 data-i18n="legal.h.host">Alojamiento <span lang="fr">(hébergeur)</span></h2>
+      <p data-i18n="legal.host.p">
         GitHub, Inc. (servicio GitHub Pages), 88 Colton Street, San Francisco, CA 94107,
         Estados Unidos · <a href="https://github.com" target="_blank" rel="noopener noreferrer">github.com</a>
       </p>
 
-      <h2>Propiedad intelectual</h2>
-      <p>
+      <h2 data-i18n="legal.h.ip">Propiedad intelectual</h2>
+      <p data-i18n="legal.ip.p">
         Los textos de este sitio pertenecen a la asociación salvo indicación contraria. El
         código fuente se publica bajo licencia GNU GPL v3. Los materiales de talleres
         enlazados pertenecen a sus autores.
       </p>
 
-      <h2>Protección de datos personales</h2>
-      <p>
+      <h2 data-i18n="legal.h.data">Protección de datos personales</h2>
+      <p data-i18n="legal.data.p1">
         Este sitio no utiliza cookies, herramientas de analítica ni formularios, y no recoge
         datos personales de forma automática.
       </p>
-      <p>
+      <p data-i18n="legal.data.p2">
         Si nos escribes por correo electrónico, la asociación (responsable del tratamiento)
         usará tu nombre, tu dirección y el contenido del mensaje únicamente para responderte y,
         si lo pides, para informarte de nuestras actividades. La base legal es tu
@@ -75,23 +103,54 @@
         datos a terceros y los conservamos mientras mantengas el contacto con la asociación o
         hasta que pidas que los borremos.
       </p>
-      <p>
+      <p data-i18n="legal.data.p3">
         Las tipografías se cargan desde Google Fonts, por lo que tu navegador envía tu
         dirección IP a Google al visitar el sitio.
       </p>
-      <p>
+      <p data-i18n="legal.data.p4">
         Conforme al Reglamento General de Protección de Datos (RGPD), puedes ejercer tus
         derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad
         escribiendo a la dirección de contacto. También puedes presentar una reclamación ante
         la <a href="https://www.cnil.fr" target="_blank" rel="noopener noreferrer">CNIL</a>.
       </p>
 
-      <p style="margin-top: 2.5rem"><a href="index.html">← Volver al inicio</a></p>
+      <p class="legal-back"><a href="index.html" data-i18n="legal.back">← Volver al inicio</a></p>
     </div>
   </main>
 
   <footer class="footer">
-    <p class="copyright">© 2026 SEEP · Association loi 1901 · RNA W751286286 · París</p>
+    <div class="footer-grid">
+      <div class="footer-org">
+        <p class="footer-name">Société des Économistes Espagnols à Paris</p>
+        <p>Sociedad de Economistas Españoles en París · Society of Spanish Economists in Paris (SEEP)</p>
+        <p data-i18n="foot.form">Asociación sin ánimo de lucro (loi 1901)</p>
+        <p>RNA W751286286 · SIRET 13113676400019</p>
+        <p>11 Place Adolphe Chérioux, 75015 Paris, France</p>
+      </div>
+      <div>
+        <h2 class="footer-title" data-i18n="foot.contact">Contacto</h2>
+        <p data-i18n="foot.mail">Correo electrónico oficial:</p>
+        <p><a class="footer-mail" href="mailto:seep@economistesespagnolesaparis.eu">seep@<wbr />economistesespagnolesaparis.eu</a></p>
+        <p class="footer-web"><a href="https://economistesespagnolesaparis.eu/">economistesespagnolesaparis.eu</a></p>
+      </div>
+      <nav aria-label="Pie de página">
+        <h2 class="footer-title" data-i18n="foot.pages">Páginas</h2>
+        <ul class="footer-links">
+          <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+          <li><a href="quienes-somos.html" data-i18n="nav.about">Quiénes somos</a></li>
+          <li><a href="actividades.html" data-i18n="nav.activities">Actividades</a></li>
+          <li><a href="miembros.html" data-i18n="nav.members">Miembros</a></li>
+          <li><a href="asociacion.html" data-i18n="nav.association">Asociación</a></li>
+          <li><a href="contacto.html" data-i18n="nav.contact">Contacto</a></li>
+          <li><a href="aviso-legal.html" data-i18n="foot.legal">Aviso legal y privacidad</a></li>
+        </ul>
+      </nav>
+    </div>
+    <p class="copyright">
+      © <span id="currentYear">2026</span> SEEP · Société des Économistes Espagnols à Paris · Association loi 1901 · Paris
+    </p>
   </footer>
+
+  <script src="script.js"></script>
 </body>
 </html>

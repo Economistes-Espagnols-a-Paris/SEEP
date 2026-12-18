@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es">
+<html lang="es" data-title-en="SEEP · Society of Spanish Economists in Paris">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -18,22 +18,21 @@
   <meta property="og:locale" content="es_ES" />
   <meta property="og:locale:alternate" content="en_GB" />
   <meta property="og:site_name" content="SEEP" />
-  <meta property="og:title" content="Sociedad de Economistas Españoles en París (SEEP)" />
+  <meta property="og:title" content="SEEP · Sociedad de Economistas Españoles en París" />
   <meta
     property="og:description"
-    content="Asociación sin ánimo de lucro que conecta a economistas españoles y de habla hispana en París mediante el PSE Spanish Seminar (PSESP), talleres y eventos sociales."
+    content="Asociación sin ánimo de lucro (loi 1901) que conecta a economistas españoles y de habla hispana en París mediante el PSE Spanish Seminar (PSESP), talleres y eventos sociales."
   />
-
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
     "@type": "NGO",
     "name": "Sociedad de Economistas Españoles en París",
-    "alternateName": "SEEP",
+    "alternateName": ["SEEP", "Society of Spanish Economists in Paris"],
     "legalName": "Société des Économistes Espagnols à Paris",
     "url": "https://economistesespagnolesaparis.eu/",
     "description": "Asociación sin ánimo de lucro (loi 1901) que reúne a economistas españoles y de habla hispana de cualquier nacionalidad que estudian, investigan o trabajan en París. Su actividad principal es el PSE Spanish Seminar (PSESP).",
-    "email": "societedeseconomistesespagnols@gmail.com",
+    "email": "seep@economistesespagnolesaparis.eu",
     "nonprofitStatus": "Nonprofit",
     "identifier": [
       { "@type": "PropertyValue", "propertyID": "RNA", "value": "W751286286" },
@@ -59,20 +58,20 @@
   <script>document.documentElement.classList.add("js");</script>
 </head>
 <body>
-  <header class="hero" id="inicio">
+  <header class="hero">
     <nav class="topbar" aria-label="Navegación principal">
-      <a class="brand" href="#inicio" aria-label="SEEP">
+      <a class="brand" href="index.html" aria-label="SEEP · Inicio">
         <span class="brand-mark">SEEP</span>
         <span class="brand-text" data-i18n="brand">Sociedad de Economistas Españoles en París</span>
       </a>
       <div class="topbar-actions">
         <ul class="menu" id="menu-principal">
-          <li><a href="#proposito" data-i18n="nav.purpose">Propósito</a></li>
-          <li><a href="#actividades" data-i18n="nav.activities">Actividades</a></li>
-          <li><a href="#equipo" data-i18n="nav.team">Quiénes somos</a></li>
-          <li><a href="#miembros" data-i18n="nav.members">Miembros</a></li>
-          <li><a href="#asociacion" data-i18n="nav.association">Asociación</a></li>
-          <li><a href="#contacto" data-i18n="nav.contact">Contacto</a></li>
+          <li><a href="index.html" aria-current="page" data-i18n="nav.home">Inicio</a></li>
+          <li><a href="quienes-somos.html" data-i18n="nav.about">Quiénes somos</a></li>
+          <li><a href="actividades.html" data-i18n="nav.activities">Actividades</a></li>
+          <li><a href="miembros.html" data-i18n="nav.members">Miembros</a></li>
+          <li><a href="asociacion.html" data-i18n="nav.association">Asociación</a></li>
+          <li><a href="contacto.html" data-i18n="nav.contact">Contacto</a></li>
         </ul>
         <button class="lang-toggle" type="button" hidden>EN</button>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" data-i18n="nav.menu">Menú</button>
@@ -89,8 +88,8 @@
         La asociación está abierta a todas las personas de <b>habla hispana</b>, sea cual sea su nacionalidad.
       </p>
       <div class="hero-actions">
-        <a class="btn btn-primary" href="#actividades" data-i18n="hero.cta1">Ver actividades</a>
-        <a class="btn btn-secondary" href="#contacto" data-i18n="hero.cta2">Unirme a la red</a>
+        <a class="btn btn-primary" href="actividades.html" data-i18n="hero.cta1">Ver actividades</a>
+        <a class="btn btn-secondary" href="miembros.html" data-i18n="hero.cta2">Unirme a la red</a>
       </div>
     </div>
     <div class="hero-sun" aria-hidden="true"></div>
@@ -129,203 +128,91 @@
           </p>
         </article>
       </div>
+      <a class="text-link section-more" href="quienes-somos.html" data-i18n="home.about.more">Conoce la asociación</a>
     </section>
 
-    <section class="section reveal alt" id="actividades">
+    <section class="section reveal alt" id="programas">
       <div class="section-heading">
-        <h2 data-i18n="act.title">Qué hacemos</h2>
+        <h2 data-i18n="home.prog.title">Nuestros programas</h2>
+        <p data-i18n="home.prog.sub">Actividades abiertas a la comunidad de habla hispana en París.</p>
       </div>
-
-      <div class="activity-layout">
-        <div class="suggestion-box">
-          <p class="eyebrow" data-i18n="act.main">Nuestra actividad principal</p>
-          <h3>PSESP · PSE Spanish Seminar</h3>
-          <p data-i18n="act.psesp">
-            Seminario de investigación en la <a href="https://www.parisschoolofeconomics.eu/" target="_blank" rel="noopener noreferrer">Paris School of Economics</a> (PSE) donde
-            investigadores de nuestra comunidad presentan y discuten sus trabajos en curso.
-            Abierto a cualquier persona de <b>habla hispana</b> interesada en la economía.
+      <div class="card-grid">
+        <article class="card">
+          <h3>PSESP</h3>
+          <p data-i18n="home.prog.c1">
+            El PSE Spanish Seminar, nuestra actividad principal: un seminario de investigación en la Paris School of Economics
+            donde investigadores de nuestra comunidad presentan y discuten sus trabajos en curso.
           </p>
-          <p class="disclaimer" data-i18n="act.disclaimer">
-            El PSESP es una actividad organizada por la SEEP. No es un seminario oficial de la
-            Paris School of Economics.
-          </p>
-        </div>
-        <ul class="activity-list">
-          <li data-i18n="act.l1">Talleres técnicos y metodológicos abiertos a miembros.</li>
-          <li data-i18n="act.l2">Eventos sociales para fortalecer vínculos e integración.</li>
-        </ul>
-      </div>
-
-      <div class="events-grid">
-        <article class="event-block upcoming">
-          <h3 data-i18n="ev.next">Próximos eventos</h3>
-          <ul class="event-list">
-            <li>
-              <div>
-                <p class="event-title">PSESP · PSE Spanish Seminar</p>
-                <p class="event-meta" data-i18n="ev.e1.meta">Viernes 13 de noviembre · 16:00 · <a href="https://www.parisschoolofeconomics.eu/" target="_blank" rel="noopener noreferrer">Paris School of Economics</a></p>
-              </div>
-              <ul class="event-talks">
-                <li><b>Alba Vázquez García</b> · <span data-i18n="ev.e1.t1">Pensiones</span></li>
-                <li><b>Maximiliano Moreno-López</b> · <span data-i18n="ev.e1.t2">Políticas de eficiencia energética</span></li>
-              </ul>
-            </li>
-          </ul>
-          <p class="event-empty" data-i18n="ev.propose">
-            ¿Quieres proponer un seminario o taller? Escríbenos.
-          </p>
-          <a class="text-link" href="#contacto" data-i18n="ev.propose.cta">Enviar propuesta</a>
+          <a class="text-link" href="actividades.html#psesp" data-i18n="home.more">Saber más</a>
         </article>
-
-        <article class="event-block history">
-          <h3 data-i18n="ev.past">Eventos pasados</h3>
-          <ul class="event-list">
-            <li>
-              <div>
-                <p class="event-title" data-i18n="ev.p1.title">Taller de Quarto · Elisa Alonso Herrero</p>
-                <p class="event-meta" data-i18n="ev.p1.meta">24 de septiembre · 11:30 a 13:00 · París</p>
-              </div>
-              <a
-                href="https://github.com/elisaalonsoh/workshop-quarto"
-                target="_blank"
-                rel="noopener noreferrer"
-                data-i18n="ev.p1.link"
-              >Material del taller</a>
-            </li>
-          </ul>
+        <article class="card">
+          <h3 data-i18n="act.ws.t">Talleres técnicos y metodológicos</h3>
+          <p data-i18n="home.prog.c2">
+            Sesiones prácticas abiertas a miembros para compartir herramientas, métodos y bases de datos.
+          </p>
+          <a class="text-link" href="actividades.html#talleres" data-i18n="home.more">Saber más</a>
+        </article>
+        <article class="card">
+          <h3 data-i18n="act.soc.t">Eventos sociales</h3>
+          <p data-i18n="home.prog.c3">
+            Encuentros para fortalecer los vínculos e integración de los economistas de habla hispana en París.
+          </p>
+          <a class="text-link" href="actividades.html#eventos-sociales" data-i18n="home.more">Saber más</a>
         </article>
       </div>
     </section>
 
-    <section class="section reveal" id="equipo">
+    <section class="section reveal" id="participa">
       <div class="section-heading">
-        <h2 data-i18n="team.title">Quiénes somos</h2>
-        <p data-i18n="team.sub">Junta directiva de la asociación.</p>
+        <h2 data-i18n="home.join.title">Participa</h2>
       </div>
-      <div class="team-grid">
-        <article class="member">
-          <img class="member-photo" src="img/equipo/elisa-alonso-herrero.jpg" alt="Elisa Alonso Herrero" width="88" height="88" loading="lazy" />
-          <div>
-            <h3>Elisa Alonso Herrero</h3>
-            <p class="member-role" data-i18n="team.r1">Presidencia</p>
-            <p class="member-bio" data-i18n="team.b1">Doctorado en la <a href="https://www.parisschoolofeconomics.eu/" target="_blank" rel="noopener noreferrer">Paris School of Economics</a>. Fiscalidad y protección social.</p>
-            <a class="member-link" href="https://elisaalonsoh.github.io/" target="_blank" rel="noopener noreferrer" data-i18n="team.web">Página web</a>
-          </div>
-        </article>
-        <article class="member">
-          <img class="member-photo" src="img/equipo/maximiliano-moreno-lopez.jpg" alt="Maximiliano Moreno-López" width="88" height="88" loading="lazy" />
-          <div>
-            <h3>Maximiliano Moreno-López</h3>
-            <p class="member-role" data-i18n="team.r2">Vicepresidencia</p>
-            <p class="member-bio" data-i18n="team.b2">Doctorado en la <a href="https://www.parisschoolofeconomics.eu/" target="_blank" rel="noopener noreferrer">Paris School of Economics</a>. Política climática, desigualdad y transición energética justa.</p>
-            <a class="member-link" href="https://maximilianomoreno-lopez.github.io" target="_blank" rel="noopener noreferrer" data-i18n="team.web">Página web</a>
-          </div>
-        </article>
-        <article class="member">
-          <img class="member-photo" src="img/equipo/alba-vazquez-garcia.jpg" alt="Alba Vázquez García" width="88" height="88" loading="lazy" />
-          <div>
-            <h3>Alba Vázquez García</h3>
-            <p class="member-role" data-i18n="team.r3">Secretaría</p>
-            <p class="member-bio" data-i18n="team.b3">Doctorado en la <a href="https://www.parisschoolofeconomics.eu/" target="_blank" rel="noopener noreferrer">Paris School of Economics</a>. Economía pública y fiscalidad del capital y del trabajo.</p>
-            <a class="member-link" href="https://avazquezgarcia.github.io/" target="_blank" rel="noopener noreferrer" data-i18n="team.web">Página web</a>
-          </div>
-        </article>
-        <article class="member">
-          <img class="member-photo" src="img/equipo/gustavo-garcia-bernal.jpg" alt="Gustavo García Bernal" width="88" height="88" loading="lazy" />
-          <div>
-            <h3>Gustavo García Bernal</h3>
-            <p class="member-role" data-i18n="team.r4">Tesorería</p>
-            <p class="member-bio" data-i18n="team.b4">Doctorado en <a href="https://www.sciencespo.fr/department-economics/" target="_blank" rel="noopener noreferrer">Sciences Po</a>. Macroeconomía cuantitativa, desigualdad y transmisión intergeneracional.</p>
-            <a class="member-link" href="https://garciabernal.github.io/" target="_blank" rel="noopener noreferrer" data-i18n="team.web">Página web</a>
-          </div>
-        </article>
+      <div class="link-grid">
+        <a class="link-card" href="miembros.html">
+          <h3 data-i18n="home.join.l1.t">Hazte socio</h3>
+          <p data-i18n="home.join.l1.p">Únete a la red de economistas de habla hispana en París.</p>
+        </a>
+        <a class="link-card" href="actividades.html#calendario">
+          <h3 data-i18n="home.join.l2.t">Calendario</h3>
+          <p data-i18n="home.join.l2.p">Próximas sesiones del PSESP, talleres y eventos pasados.</p>
+        </a>
+        <a class="link-card" href="asociacion.html">
+          <h3 data-i18n="home.join.l3.t">La asociación</h3>
+          <p data-i18n="home.join.l3.p">Datos legales, junta directiva y correo oficial de la SEEP.</p>
+        </a>
       </div>
-    </section>
-
-    <section class="section reveal alt" id="miembros">
-      <div class="section-heading">
-        <h2 data-i18n="mem.title">Miembros</h2>
-        <p data-i18n="mem.sub">Las personas que hacen la SEEP: socios y colaboradores.</p>
-      </div>
-      <div class="people-grid">
-        <article class="people-block">
-          <h3 data-i18n="mem.s.t">Socios</h3>
-          <p class="people-desc" data-i18n="mem.s.p">
-            Personas de habla hispana que estudian, investigan o trabajan en París y forman parte de la asociación.
-          </p>
-          <!--
-            Para añadir un socio, copia este bloque dentro de la lista y borra el <li class="people-empty">:
-            <li>
-              <span class="person-name">Nombre Apellido</span>
-              <span class="person-aff">Institución</span>
-              <a class="person-link" href="https://..." target="_blank" rel="noopener noreferrer">Web</a>
-            </li>
-          -->
-          <ul class="people-list">
-            <li class="people-empty" data-i18n="mem.s.empty">Muy pronto publicaremos aquí la lista de socios.</li>
-          </ul>
-          <a class="text-link" href="mailto:societedeseconomistesespagnols@gmail.com?subject=Hacerme%20socio%20de%20la%20SEEP" data-i18n="mem.s.cta">Hazte socio</a>
-        </article>
-
-        <article class="people-block">
-          <h3 data-i18n="mem.c.t">Colaboradores</h3>
-          <p class="people-desc" data-i18n="mem.c.p">
-            Personas e instituciones que apoyan a la SEEP presentando en el PSESP, impartiendo talleres o ayudando a organizar actividades.
-          </p>
-          <!-- Mismo formato que los socios: un <li> por colaborador. -->
-          <ul class="people-list">
-            <li class="people-empty" data-i18n="mem.c.empty">Muy pronto publicaremos aquí la lista de colaboradores.</li>
-          </ul>
-          <a class="text-link" href="mailto:societedeseconomistesespagnols@gmail.com?subject=Colaborar%20con%20la%20SEEP" data-i18n="mem.c.cta">Quiero colaborar</a>
-        </article>
-      </div>
-    </section>
-
-    <section class="section reveal" id="asociacion">
-      <div class="section-heading">
-        <h2 data-i18n="assoc.title">Datos de la asociación</h2>
-      </div>
-      <dl class="association-data">
-        <div>
-          <dt data-i18n="assoc.name">Nombre legal</dt>
-          <dd>Société des Économistes Espagnols à Paris</dd>
-        </div>
-        <div>
-          <dt data-i18n="assoc.form">Forma jurídica</dt>
-          <dd data-i18n="assoc.form.v">Asociación sin ánimo de lucro (Loi 1901)</dd>
-        </div>
-        <div>
-          <dt data-i18n="assoc.rna">Número RNA (Répertoire National des Associations)</dt>
-          <dd>W751286286</dd>
-        </div>
-        <div>
-          <dt data-i18n="assoc.siret">Número SIRET</dt>
-          <dd>13113676400019</dd>
-        </div>
-        <div>
-          <dt data-i18n="assoc.seat">Sede social</dt>
-          <dd>11 Place Adolphe Chérioux, 75015 Paris, France</dd>
-        </div>
-        <div>
-          <dt data-i18n="assoc.contact">Contacto</dt>
-          <dd><a href="mailto:societedeseconomistesespagnols@gmail.com">societedeseconomistesespagnols@gmail.com</a></dd>
-        </div>
-      </dl>
     </section>
   </main>
 
-  <footer class="footer" id="contacto">
-    <h2 data-i18n="foot.title">Contacto</h2>
-    <p data-i18n="foot.text">
-      Para unirte a la comunidad, participar en actividades o resolver dudas,
-      escríbenos a:
-    </p>
-    <p>
-      <a class="footer-mail" href="mailto:societedeseconomistesespagnols@gmail.com">societedeseconomistesespagnols@gmail.com</a>
-    </p>
+  <footer class="footer">
+    <div class="footer-grid">
+      <div class="footer-org">
+        <p class="footer-name">Société des Économistes Espagnols à Paris</p>
+        <p>Sociedad de Economistas Españoles en París · Society of Spanish Economists in Paris (SEEP)</p>
+        <p data-i18n="foot.form">Asociación sin ánimo de lucro (loi 1901)</p>
+        <p>RNA W751286286 · SIRET 13113676400019</p>
+        <p>11 Place Adolphe Chérioux, 75015 Paris, France</p>
+      </div>
+      <div>
+        <h2 class="footer-title" data-i18n="foot.contact">Contacto</h2>
+        <p data-i18n="foot.mail">Correo electrónico oficial:</p>
+        <p><a class="footer-mail" href="mailto:seep@economistesespagnolesaparis.eu">seep@<wbr />economistesespagnolesaparis.eu</a></p>
+        <p class="footer-web"><a href="https://economistesespagnolesaparis.eu/">economistesespagnolesaparis.eu</a></p>
+      </div>
+      <nav aria-label="Pie de página">
+        <h2 class="footer-title" data-i18n="foot.pages">Páginas</h2>
+        <ul class="footer-links">
+          <li><a href="index.html" data-i18n="nav.home">Inicio</a></li>
+          <li><a href="quienes-somos.html" data-i18n="nav.about">Quiénes somos</a></li>
+          <li><a href="actividades.html" data-i18n="nav.activities">Actividades</a></li>
+          <li><a href="miembros.html" data-i18n="nav.members">Miembros</a></li>
+          <li><a href="asociacion.html" data-i18n="nav.association">Asociación</a></li>
+          <li><a href="contacto.html" data-i18n="nav.contact">Contacto</a></li>
+          <li><a href="aviso-legal.html" data-i18n="foot.legal">Aviso legal y privacidad</a></li>
+        </ul>
+      </nav>
+    </div>
     <p class="copyright">
-      © <span id="currentYear">2026</span> SEEP · Association loi 1901 · RNA W751286286 · Paris
-      · <a href="aviso-legal.html" data-i18n="foot.legal">Aviso legal y privacidad</a>
+      © <span id="currentYear">2026</span> SEEP · Société des Économistes Espagnols à Paris · Association loi 1901 · Paris
     </p>
   </footer>
 
