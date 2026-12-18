@@ -182,7 +182,6 @@ a {
   border-color: var(--accent-light);
 }
 
-.lang-toggle,
 .menu-toggle {
   border: 1px solid rgba(255, 255, 255, 0.35);
   border-radius: 999px;
@@ -197,8 +196,6 @@ a {
   transition: background 0.2s ease, border-color 0.2s ease;
 }
 
-.lang-toggle:hover,
-.lang-toggle:focus-visible,
 .menu-toggle:hover,
 .menu-toggle:focus-visible {
   background: rgba(255, 255, 255, 0.1);
@@ -207,6 +204,44 @@ a {
 
 .menu-toggle {
   display: none;
+}
+
+/* Selector de idioma ES · FR · EN */
+.lang-switch {
+  display: inline-flex;
+  gap: 2px;
+  padding: 2px;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 999px;
+}
+
+.lang-switch[hidden] {
+  display: none;
+}
+
+.lang-switch button {
+  border: 0;
+  border-radius: 999px;
+  background: transparent;
+  color: rgba(255, 252, 245, 0.75);
+  padding: 0.25rem 0.55rem;
+  font: inherit;
+  font-size: 0.8rem;
+  font-weight: 600;
+  letter-spacing: 0.5px;
+  cursor: pointer;
+  transition: background 0.2s ease, color 0.2s ease;
+}
+
+.lang-switch button:hover,
+.lang-switch button:focus-visible {
+  color: #fff;
+  background: rgba(255, 255, 255, 0.1);
+}
+
+.lang-switch button[aria-pressed="true"] {
+  color: var(--navy);
+  background: #fffcf5;
 }
 
 .hero-content {

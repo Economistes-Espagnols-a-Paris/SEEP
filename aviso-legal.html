@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es" data-title-en="Legal notice & privacy · SEEP">
+<html lang="es" data-title-fr="Mentions légales · SEEP" data-title-en="Legal notice & privacy · SEEP">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -16,6 +16,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://economistesespagnolesaparis.eu/aviso-legal.html" />
   <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="fr_FR" />
   <meta property="og:locale:alternate" content="en_GB" />
   <meta property="og:site_name" content="SEEP" />
   <meta property="og:title" content="Aviso legal y privacidad · SEEP" />
@@ -49,14 +50,18 @@
           <li><a href="asociacion.html" data-i18n="nav.association">Asociación</a></li>
           <li><a href="contacto.html" data-i18n="nav.contact">Contacto</a></li>
         </ul>
-        <button class="lang-toggle" type="button" hidden>EN</button>
+        <div class="lang-switch" role="group" aria-label="Idioma · Langue · Language" hidden>
+          <button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="true">ES</button>
+          <button type="button" data-lang="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+          <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+        </div>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" data-i18n="nav.menu">Menú</button>
       </div>
     </nav>
 
     <div class="page-header-content">
       <h1 data-i18n="legal.title">Aviso legal y privacidad</h1>
-      <p class="lead" lang="fr">Mentions légales et politique de confidentialité</p>
+      <p class="lead" lang="fr" data-i18n="legal.sub">Mentions légales et politique de confidentialité</p>
     </div>
   </header>
 

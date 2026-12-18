@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="es" data-title-en="Contact · SEEP">
+<html lang="es" data-title-fr="Contact · SEEP" data-title-en="Contact · SEEP">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
@@ -16,6 +16,7 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://economistesespagnolesaparis.eu/contacto.html" />
   <meta property="og:locale" content="es_ES" />
+  <meta property="og:locale:alternate" content="fr_FR" />
   <meta property="og:locale:alternate" content="en_GB" />
   <meta property="og:site_name" content="SEEP" />
   <meta property="og:title" content="Contacto · SEEP" />
@@ -49,7 +50,11 @@
           <li><a href="asociacion.html" data-i18n="nav.association">Asociación</a></li>
           <li><a href="contacto.html" aria-current="page" data-i18n="nav.contact">Contacto</a></li>
         </ul>
-        <button class="lang-toggle" type="button" hidden>EN</button>
+        <div class="lang-switch" role="group" aria-label="Idioma · Langue · Language" hidden>
+          <button type="button" data-lang="es" lang="es" aria-label="Español" aria-pressed="true">ES</button>
+          <button type="button" data-lang="fr" lang="fr" aria-label="Français" aria-pressed="false">FR</button>
+          <button type="button" data-lang="en" lang="en" aria-label="English" aria-pressed="false">EN</button>
+        </div>
         <button class="menu-toggle" type="button" aria-expanded="false" aria-controls="menu-principal" data-i18n="nav.menu">Menú</button>
       </div>
     </nav>
