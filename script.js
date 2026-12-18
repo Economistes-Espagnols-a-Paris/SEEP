@@ -22,14 +22,14 @@ const EN = {
   "hero.title": "Society of Spanish Economists in Paris",
   "hero.intro":
     "Our goal is to bring together Spanish economists who study, research or work in Paris, building an active network of contact, support and exchange. Through seminars, workshops and social gatherings we aim to foster <b>collaboration</b> and <b>integration</b> within our community, <b>share</b> our work and encourage the flow of <b>ideas</b>.",
-  "hero.open": "The association is open to all <b>Spanish speakers</b>, whatever their nationality.",
+  "hero.open": "The association is open to <b>Spaniards</b> and to anyone <b>researching Spain</b>, whatever their nationality.",
   "hero.cta1": "See activities",
   "hero.cta2": "Join the network",
 
   "purpose.title": "Our purpose",
   "purpose.c1.t": "Connect",
   "purpose.c1.p":
-    "We maintain a support network among Spanish and Spanish-speaking economists living in Paris, making professional and personal contact easier.",
+    "We maintain a support network among Spanish economists living in Paris and those who research Spain, making professional and personal contact easier.",
   "purpose.c2.t": "Share",
   "purpose.c2.p": "Our meetings let us share research, tools, datasets and hands-on experience.",
   "purpose.c3.t": "Collaborate",
@@ -37,15 +37,15 @@ const EN = {
 
   "home.about.more": "About the association",
   "home.prog.title": "Our programmes",
-  "home.prog.sub": "Activities open to the Spanish-speaking community in Paris.",
+  "home.prog.sub": "Activities open to Spaniards and to anyone researching Spain in Paris.",
   "home.prog.c1":
     "The PSE Spanish Seminar, our main activity: a research seminar at the Paris School of Economics where researchers from our community present and discuss their work in progress.",
   "home.prog.c2": "Hands-on sessions open to members to share tools, methods and datasets.",
-  "home.prog.c3": "Gatherings to strengthen ties and integration among Spanish-speaking economists in Paris.",
+  "home.prog.c3": "Gatherings to strengthen ties and integration within our community in Paris.",
   "home.more": "Learn more",
   "home.join.title": "Get involved",
   "home.join.l1.t": "Become a member",
-  "home.join.l1.p": "Join the network of Spanish-speaking economists in Paris.",
+  "home.join.l1.p": "Join the network of Spanish economists and researchers working on Spain in Paris.",
   "home.join.l2.t": "Calendar",
   "home.join.l2.p": "Upcoming PSESP sessions, workshops and past events.",
   "home.join.l3.t": "The association",
@@ -54,7 +54,7 @@ const EN = {
   // Quiénes somos
   "about.eyebrow": "The association",
   "about.title": "Who we are",
-  "about.lead": "A network of Spanish and Spanish-speaking economists who study, research or work in Paris.",
+  "about.lead": "A network of Spanish economists in Paris and of people who research Spain.",
   "about.mission.title": "Our mission",
   "about.m1":
     'The <b lang="es">Sociedad de Economistas Españoles en París</b> (SEEP), in French <b lang="fr">Société des Économistes Espagnols à Paris</b>, is a non-profit association governed by the French law of 1 July 1901, based in Paris.',
@@ -62,7 +62,7 @@ const EN = {
   "about.who.l1": "Master's and PhD students in economics at universities and research centres in Paris.",
   "about.who.l2": "Researchers working in economics or related fields.",
   "about.who.l3": "Economists working in Paris, in the public or private sector.",
-  "about.who.note": "Whatever their nationality, all Spanish speakers are welcome.",
+  "about.who.note": "Whatever their nationality, everyone researching Spain is welcome.",
   "about.board.title": "Board",
   "about.board.sub": "The people who run the association.",
 
@@ -79,10 +79,10 @@ const EN = {
   // Actividades
   "act.eyebrow": "Programmes and activities",
   "act.title": "What we do",
-  "act.lead": "Seminars, workshops and gatherings for the community of Spanish-speaking economists in Paris.",
+  "act.lead": "Seminars, workshops and gatherings for Spanish economists and people researching Spain in Paris.",
   "act.main": "Our main activity",
   "act.psesp":
-    'A research seminar at the <a href="https://www.parisschoolofeconomics.eu/" target="_blank" rel="noopener noreferrer">Paris School of Economics</a> (PSE) where researchers from our community present and discuss their work in progress. Open to any <b>Spanish speaker</b> interested in economics.',
+    'A research seminar at the <a href="https://www.parisschoolofeconomics.eu/" target="_blank" rel="noopener noreferrer">Paris School of Economics</a> (PSE) where researchers from our community present and discuss their work in progress. Open to <b>Spaniards</b> and to anyone <b>researching Spain</b>.',
   "psesp.p2":
     "Each session features one or more presentations of work in progress, followed by questions and discussion. The aim is for speakers to receive useful feedback on their research and for the community to learn what other economists in Paris are working on.",
   "psesp.p3": "If you would like to present your work or be notified of upcoming sessions, write to us.",
@@ -91,7 +91,7 @@ const EN = {
   "psesp.f2.t": "Speakers",
   "psesp.f2.v": "Researchers from our community with work in progress.",
   "psesp.f3.t": "Who can attend",
-  "psesp.f3.v": "Any Spanish speaker interested in economics.",
+  "psesp.f3.v": "Spaniards and anyone researching Spain.",
   "psesp.f4.t": "Organised by",
   "psesp.f4.v": "Society of Spanish Economists in Paris (SEEP)",
   "act.disclaimer": "PSESP is an activity organised by SEEP. It is not an official Paris School of Economics seminar.",
@@ -102,7 +102,7 @@ const EN = {
   "act.ws.ex": "For example, the Quarto workshop taught by Elisa Alonso Herrero (see the calendar).",
   "act.soc.t": "Social events",
   "act.soc.p":
-    "Informal gatherings to strengthen ties among Spanish-speaking economists in Paris and help newcomers settle into the city.",
+    "Informal gatherings to strengthen ties within our community in Paris and help newcomers settle into the city.",
   "act.net.t": "Support network and joint projects",
   "act.net.p": "The association puts its members in touch and serves as a platform to develop joint projects and seek funding.",
   "act.cta.title": "Would you like to present or teach a workshop?",
@@ -128,7 +128,7 @@ const EN = {
   "mem.title": "Members",
   "mem.sub": "The people who make SEEP: members and collaborators.",
   "mem.s.t": "Members",
-  "mem.s.p": "Spanish speakers who study, research or work in Paris and belong to the association.",
+  "mem.s.p": "Spaniards or people researching Spain who study or work in Paris and belong to the association.",
   "mem.s.empty": "The list of members will be published here soon.",
   "mem.s.cta": "Become a member",
   "mem.c.t": "Collaborators",
@@ -137,7 +137,7 @@ const EN = {
   "mem.c.cta": "Collaborate with us",
   "mem.how.title": "How to get involved",
   "mem.how.sub": "Write to the association's official email and we will explain the next steps.",
-  "mem.how.c1": "If you speak Spanish and study, research or work in Paris, you can join the association.",
+  "mem.how.c1": "If you are Spanish or research Spain, and you study or work in Paris, you can join the association.",
   "mem.how.c2.t": "Present at PSESP",
   "mem.how.c2": "Propose a presentation of your work in progress at the PSE Spanish Seminar.",
   "mem.how.c3": "Teach a workshop, help organise activities or support the association from your institution.",
