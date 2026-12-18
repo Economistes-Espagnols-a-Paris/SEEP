@@ -118,6 +118,7 @@ const EN = {
   "ev.e1.meta": 'Friday 13 November · 4 pm · <a href="https://www.parisschoolofeconomics.eu/" target="_blank" rel="noopener noreferrer">Paris School of Economics</a>',
   "ev.e1.t1": "Pensions",
   "ev.e1.t2": "Energy efficiency policies",
+  "ev.e1.slides": "Slides (PDF)",
   "ev.p1.title": "Quarto workshop · Elisa Alonso Herrero",
   "ev.p1.meta": "24 September · 11:30 am to 1 pm · Paris",
   "ev.p1.link": "Workshop materials",
