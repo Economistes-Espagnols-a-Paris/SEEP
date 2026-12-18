@@ -57,7 +57,7 @@ const EN = {
   "about.lead": "A network of Spanish and Spanish-speaking economists who study, research or work in Paris.",
   "about.mission.title": "Our mission",
   "about.m1":
-    'The <b>Society of Spanish Economists in Paris</b> (SEEP), in French <b lang="fr">Société des Économistes Espagnols à Paris</b> and in Spanish <b lang="es">Sociedad de Economistas Españoles en París</b>, is a non-profit association governed by the French law of 1 July 1901, based in Paris.',
+    'The <b lang="es">Sociedad de Economistas Españoles en París</b> (SEEP), in French <b lang="fr">Société des Économistes Espagnols à Paris</b>, is a non-profit association governed by the French law of 1 July 1901, based in Paris.',
   "about.who.title": "Who we are for",
   "about.who.l1": "Master's and PhD students in economics at universities and research centres in Paris.",
   "about.who.l2": "Researchers working in economics or related fields.",
@@ -150,7 +150,6 @@ const EN = {
   "assoc.name": "Legal name",
   "assoc.acronym": "Acronym",
   "assoc.name.es": "Name in Spanish",
-  "assoc.name.en": "Name in English",
   "assoc.form": "Legal form",
   "assoc.form.v": "Non-profit association (Loi 1901)",
   "assoc.rna": "RNA number (Répertoire National des Associations)",
@@ -160,7 +159,7 @@ const EN = {
   "assoc.web": "Official website",
   "assoc.domain.title": "Official domain and email",
   "assoc.domain.p1":
-    "<b>economistesespagnolesaparis.eu</b> is the official domain of the Société des Économistes Espagnols à Paris (Society of Spanish Economists in Paris), and this website is its official site.",
+    "<b>economistesespagnolesaparis.eu</b> is the official domain of the Société des Économistes Espagnols à Paris (Sociedad de Economistas Españoles en París), and this website is its official site.",
   "assoc.domain.p2":
     "<b>seep@economistesespagnolesaparis.eu</b> is the association's official email address and the contact channel for all our programmes: the PSE Spanish Seminar (PSESP), the technical and methodological workshops and the social events.",
   "assoc.gov.title": "Governance",
